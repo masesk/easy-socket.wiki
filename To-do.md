@@ -1,0 +1,1 @@
+1. Add socketSendAndAwait(function<> callback) in the client to wait for a response from the serve.
